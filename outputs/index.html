@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#a9ddf2">
+  <title>奶龙的小小岛</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="返回首页"><span class="brand-mark">龙</span><span>奶龙的小小岛</span></a>
+    <div class="nav-actions">
+      <button class="icon-button" id="soundBtn" aria-label="关闭音效" title="切换音效">♪</button>
+      <button class="icon-button" id="themeBtn" aria-label="切换到夜晚" title="切换昼夜">☀</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="sky-decor" aria-hidden="true">
+        <div class="sun"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div>
+        <div class="hill hill-a"></div><div class="hill hill-b"></div><div class="ground"></div>
+      </div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span>今天也是软乎乎的一天</p>
+          <h1>奶龙</h1>
+          <p class="tagline">一只贪吃、爱笑，偶尔发发呆的黄色小恐龙。<small>戳戳它，也许会收到一个热乎乎的回应。</small></p>
+          <div class="hero-actions">
+            <button class="button" id="sayHiBtn">和奶龙打招呼</button>
+            <button class="button secondary" id="feedJumpBtn">带它去吃好吃的</button>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="可爱的黄色小恐龙站在小岛上">
+          <span class="bubble bubble-a" aria-hidden="true">♥</span>
+          <span class="bubble bubble-b" aria-hidden="true">✦</span>
+          <div class="speech" id="speech">今天要一起玩吗？</div>
+          <div class="dino-wrap" id="dino" role="button" tabindex="0" aria-label="戳一戳奶龙">
+            <div class="dino">
+              <div class="tail"></div>
+              <div class="dino-body">
+                <div class="belly"></div><div class="arm arm-left"></div><div class="arm arm-right"></div>
+                <div class="foot foot-left"></div><div class="foot foot-right"></div>
+              </div>
+              <div class="head">
+                <span class="horn horn-left"></span><span class="horn horn-right"></span>
+                <div class="snout">
+                  <span class="eye eye-left"></span><span class="eye eye-right"></span>
+                  <span class="nostril nostril-left"></span><span class="nostril nostril-right"></span>
+                  <span class="blush blush-left"></span><span class="blush blush-right"></span><span class="mouth"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-cue">往下看看 <span>↓</span></div>
+    </section>
+
+    <section class="section feed-section" id="feed">
+      <div class="section-inner">
+        <p class="section-kicker">投喂时间</p>
+        <h2>奶龙的快乐，很大一部分来自好吃的。</h2>
+        <div class="feed-layout">
+          <div class="mood-board">
+            <div class="mini-dino" aria-hidden="true">
+              <div class="mini-body"></div><div class="mini-belly"></div><div class="mini-head"></div>
+              <div class="mini-face" id="miniFace">•ᴗ•</div>
+            </div>
+            <span class="mood-label" id="moodLabel">期待投喂中</span>
+          </div>
+          <div class="snack-panel">
+            <h3>今天想给奶龙吃什么？</h3>
+            <p>每一口都会增加快乐值，但它最喜欢的那一个，需要你亲自试试看。</p>
+            <div class="snacks">
+              <button class="snack" data-snack="甜甜圈" data-points="16"><span class="emoji">🍩</span><strong>甜甜圈</strong><small>香香软软</small></button>
+              <button class="snack" data-snack="小蛋糕" data-points="24"><span class="emoji">🍰</span><strong>小蛋糕</strong><small>今日最爱</small></button>
+              <button class="snack" data-snack="脆苹果" data-points="12"><span class="emoji">🍎</span><strong>脆苹果</strong><small>咔嚓一口</small></button>
+            </div>
+            <div class="meter-row"><span>今日快乐值</span><span id="meterText">28%</span></div>
+            <div class="meter" role="progressbar" aria-label="奶龙今日快乐值" aria-valuemin="0" aria-valuemax="100" aria-valuenow="28"><div class="meter-fill" id="meterFill"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section moments" id="moments">
+      <div class="section-inner">
+        <div class="moments-head">
+          <div><p class="section-kicker">小岛日记</p><h2>奶龙刚刚经过的三个瞬间</h2></div>
+          <p>没有什么惊天动地的大事，只有认真吃饭、晒太阳，和把平凡的一天过得圆滚滚。</p>
+        </div>
+        <div class="moment-grid">
+          <article class="moment-card"><div class="moment-visual sky">☁️</div><h3>10:30 追到一朵云</h3><p>虽然最后发现它不能吃。</p></article>
+          <article class="moment-card"><div class="moment-visual custard">🍮</div><h3>14:05 布丁失踪事件</h3><p>嫌疑龙嘴角有明显证据。</p></article>
+          <article class="moment-card"><div class="moment-visual grass">🌱</div><h3>17:40 和小草说晚安</h3><p>顺便约好明天继续晒太阳。</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>●</span><span>愿你今天也有奶龙一样简单的快乐</span><span>●</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
